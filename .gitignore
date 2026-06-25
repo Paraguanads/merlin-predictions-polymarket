@@ -1,0 +1,27 @@
+# Dependency directories
+/node_modules
+
+# Build output
+/dist
+
+# Environment variables & private keys
+/.env
+/keys
+
+# Local trades history & databases
+/trades/
+
+# Local logs
+/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backups and temporary files
+*.bak
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
